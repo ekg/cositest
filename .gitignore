@@ -1,0 +1,56 @@
+# Rust
+target/
+Cargo.lock
+*.rs.bk
+
+# LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.lol
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*~
+*.pruned.og
+*.sorted.og
+
+# Large data files - exclude everything except minimal reproduction set
+six_regions_test/
+six_regions_test.tar.gz
+alleles_chiara_analysis/
+alleles_chiara_analysis.tar.gz
+all_seqs.fa
+seqwish-*
+gafpack
+
+# Keep only essential files for reproduction
+# Keep: hla-f.fa.gz, hla-f.paf, hla-f.k*.gfa
+
+# Simulation outputs
+*.fq
+*.fastq
+*.sam
+*.bam
+*.cram
+*.vcf
+*.gamp
+diploid_reads.fq
+reads*.fq
+hap*.fa
+combined.fa
+alignment.paf
+predicted_*.fa
+true_*.fa
+
+# Intermediate graph files
+*.seqwish-k*.gfa
+*.og
